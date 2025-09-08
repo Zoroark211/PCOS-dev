@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html>
+<head>
+  	<meta charset="utf-8">
+  	<meta name="viewport" content="initial-scale=1, width=device-width">
+  	
+  	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" />
+  	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" />
+  	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM Plex Sans:wght@400&display=swap" />
+  	
+  	
+  	
+</head>
+<body>
+  	
+  	<div class="pcos-mobile">
+    		<div class="modal-header-h4-style-parent">
+      			<div class="modal-header-">You’re done!</div>
+      			<div class="frame-wrapper">
+        				<div class="group-parent">
+          					<div class="frame-container">
+            						<div class="frame-parent">
+              							<div class="modal-body-text-wrapper">
+                								<div class="modal-body-text">Ready for the final step? You don’t have to do this alone ever again.</div>
+              							</div>
+              							<div class="frame-div">
+                								<div class="checkbox-label-wrapper">
+                  									<label for="join" class="checkbox-label">
+                    										<input type="checkbox" id="join" name="joined">
+															<span class="checkbox"></span>
+                    										<div class="text">
+                      											<div class="label">
+                        												<p class="join-the-pcos">Join the PCOS community and stay up </p>
+                        												<p class="join-the-pcos">to date with new solutions</p>
+                      											</div>
+                    										</div>
+													</label>
+                								</div>
+              							</div>
+              							<div class="input-field-text-field">
+                								<label class="label1">Email</label>
+                								<div class="input-field">
+                  									<input type="email" id="email" name="email" placeholder="you@example.com" required>
+                								</div>
+              							</div>
+            						</div>
+          					</div>
+          					<div class="frame-wrapper1">
+            						<div class="frame-group">
+              							<div class="buttons-main-parent">
+                								<button class="buttons-main">
+                  									<div class="button-label">Back</div>
+												</button>
+                								<button class="buttons-main1">
+                  									<div class="button-label">Complete</div>
+												</button>
+              							</div>
+              							<div class="group-wrapper">
+                								<div class="group-container">
+                  									<div class="group-frame">
+                    										<div class="modal-header-h4-style-wrapper">
+                      											<div class="modal-header-container">
+                        												<p class="join-the-pcos">© Footer info and other stuff can go here</p>
+                        												<p class="join-the-pcos">&nbsp;</p>
+                        												<p class="join-the-pcos">Other info that’s needed in the footer as well</p>
+                      											</div>
+                    										</div>
+                  									</div>
+                  									<div class="navigation">
+                    										<div class="nav-items">
+                    										</div>
+                  									</div>
+                								</div>
+              							</div>
+            						</div>
+          					</div>
+        				</div>
+      			</div>
+    		</div>
+    		<div class="ui-shell-header-menu-item">
+      			<div class="menu-item">
+        				<div class="link">Terms of Use</div>
+      			</div>
+    		</div>
+    		<div class="ui-shell-header-menu-item1">
+      			<div class="menu-item">
+        				<div class="link">Privacy</div>
+      			</div>
+    		</div>
+    		<div class="ui-shell-header-menu-item2">
+      			<div class="menu-item">
+        				<div class="link">Contact</div>
+      			</div>
+    		</div>
+  	</div>
+  	
+  	
+  	
+  	
+</body>
+<style>
+body {
+  	margin: 0;
+  	line-height: normal;
+}
+.modal-header- {
+  	align-self: stretch;
+  	position: relative;
+  	line-height: 38px;
+  	font-weight: 600;
+}
+.modal-body-text {
+  	width: 278px;
+  	position: relative;
+  	line-height: 24px;
+  	display: -webkit-inline-box;
+  	overflow: hidden;
+  	text-overflow: ellipsis;
+  	-webkit-line-clamp: 5;
+  	-webkit-box-orient: vertical;
+  	flex-shrink: 0;
+}
+.modal-body-text-wrapper {
+  	align-self: stretch;
+  	border-radius: 20px 0px 20px 20px;
+  	background-color: #fef1f6;
+  	display: flex;
+  	flex-direction: row;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	font-size: 18px;
+  	color: #000;
+}
+.join-the-pcos {
+  	margin: 0;
+}
+.label {
+  	position: relative;
+  	line-height: 18px;
+}
+.text {
+  	display: flex;
+  	flex-direction: row;
+  	align-items: flex-start;
+  	justify-content: flex-start;
+  	padding: 4px 0px 0px;
+}
+.checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 16px;
+  color: #a52699;
+  margin-bottom: 12px;
+  cursor: pointer;
+  user-select: none;
+}
+.checkbox-label input[type="checkbox"] {
+  display: none;
+}
+.checkbox {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  min-height: 28px;
+  max-width: 28px;
+  max-height: 28px;
+  border: 1px solid #ec0075;
+  border-radius: 4px;
+  background-color: #fef1f6;
+  position: relative;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+.checkbox::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 8px;
+  width: 6px;
+  height: 12px;
+  border: solid #ec0075;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.checkbox-label input[type="checkbox"]:checked + .checkbox::after {
+  opacity: 1;
+}
+.checkbox-label-wrapper {
+  	width: 331px;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: flex-start;
+}
+.frame-div {
+  	align-self: stretch;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: flex-start;
+}
+.label1 {
+  	position: relative;
+  	line-height: 24px;
+}
+.placeholder-text {
+  	align-self: stretch;
+  	flex: 1;
+  	position: relative;
+  	line-height: 18px;
+}
+/*.input-field {
+  	align-self: stretch;
+  	border-radius: 4px;
+  	background-color: #fef1f6;
+  	border: 1px solid #666;
+  	box-sizing: border-box;
+  	height: 52px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+  	display: flex;
+  	flex-direction: row;
+  	align-items: flex-start;
+  	justify-content: flex-start;
+  	padding: 16px;
+  	color: #000;
+}*/
+.input-field input[type="email"] {
+  width: 100%;
+  height: 52px;
+  padding: 12px 16px;
+  font-size: 16px;
+  color: #000;
+  border: 1px solid #ec0075;
+  border-radius: 4px;
+  background-color: #fef1f6;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.input-field input[type="email"]:focus {
+  outline: none;
+  border-color: #a52699;
+  box-shadow: 0 0 0 3px rgba(236, 0, 117, 0.2);
+}
+.input-field input[type="email"]::placeholder {
+  color: #a0a0a0;
+  font-size: 14px;
+}
+.input-field input.error {
+  border-color: red;
+  background-color: #ffe5e5;
+}
+.input-field-text-field {
+  	width: 328px;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: flex-start;
+  	gap: 6px;
+  	font-family: Inter;
+}
+.frame-parent {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	width: 331px;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: flex-start;
+  	gap: 24px;
+}
+.frame-container {
+  	width: 331px;
+  	position: relative;
+  	height: 254px;
+}
+.button-label {
+  	position: relative;
+  	line-height: 20px;
+  	font-weight: 500;
+}
+.buttons-main {
+  	position: relative;
+	border-radius: 4px;
+	border: 3px solid #ec0075;
+	box-sizing: border-box;
+	width: 100%;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	padding: 16px 40px;
+	text-align: left;
+	font-size: 18px;
+	color: #ec0075;
+	font-family: Inter;
+	background-color: transparent;
+}
+.buttons-main:hover{
+	background-color: #ec0075;
+	color: #f3dbdb;
+}
+.buttons-main1 {
+  	position: relative;
+	border-radius: 4px;
+	border: 3px solid #ec0075;
+	background-color: #ec0075;
+	width: 100%;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	padding: 16px 40px;
+	box-sizing: border-box;
+	text-align: left;
+	font-size: 18px;
+	color: #f3dbdb;
+	font-family: Inter;
+}
+.buttons-main1:hover{
+	background-color: #f3dbdb;
+	color: #ec0075;
+}
+.buttons-main-parent {
+  	display: flex;
+  	flex-direction: row;
+  	align-items: center;
+  	justify-content: flex-start;
+  	gap: 84px;
+	margin-top: 42px;
+}
+.modal-header-container {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	line-height: 26px;
+  	display: inline-block;
+  	width: 328px;
+}
+.modal-header-h4-style-wrapper {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	width: 328px;
+  	height: 130px;
+}
+.group-frame {
+  	position: absolute;
+  	top: 0px;
+  	left: 3px;
+  	width: 328px;
+  	height: 130px;
+}
+.nav-items {
+  	width: 147px;
+  	height: 48px;
+}
+.navigation {
+  	position: absolute;
+  	top: 154px;
+  	left: 0px;
+  	width: 147px;
+  	display: flex;
+  	flex-direction: row;
+  	align-items: flex-start;
+  	justify-content: flex-start;
+}
+.group-container {
+  	width: 331px;
+  	position: relative;
+  	height: 202px;
+}
+.group-wrapper {
+  	align-self: stretch;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: flex-start;
+  	color: #a52598;
+}
+.frame-group {
+  	align-self: stretch;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: flex-start;
+  	gap: 150px;
+}
+.frame-wrapper1 {
+  	align-self: stretch;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	justify-content: flex-start;
+  	font-size: 18px;
+  	color: #ec0075;
+  	font-family: Inter;
+}
+.group-parent {
+  	align-self: stretch;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: flex-start;
+  	gap: 32px;
+}
+.frame-wrapper {
+  	align-self: stretch;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-end;
+  	justify-content: flex-start;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #a52699;
+}
+.modal-header-h4-style-parent {
+  	position: absolute;
+  	top: 24px;
+  	left: 24px;
+  	width: 328px;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	justify-content: flex-start;
+  	gap: 32px;
+  	text-align: center;
+  	font-size: 32px;
+  	color: #f3dbdb;
+  	font-family: Quicksand;
+}
+.link {
+  	position: relative;
+  	letter-spacing: 0.16px;
+  	line-height: 18px;
+}
+.menu-item {
+  	display: flex;
+  	flex-direction: row;
+  	align-items: center;
+  	justify-content: flex-start;
+  	padding: 15px 16px;
+}
+.ui-shell-header-menu-item {
+  	position: absolute;
+  	top: 893px;
+  	left: 14px;
+  	background-color: rgba(255, 255, 255, 0);
+  	border-bottom: 1px solid #c6c6c6;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: flex-start;
+}
+.ui-shell-header-menu-item1 {
+  	position: absolute;
+  	top: 893px;
+  	left: 166px;
+  	background-color: rgba(255, 255, 255, 0);
+  	border-bottom: 1px solid #c6c6c6;
+  	box-sizing: border-box;
+  	width: 85px;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: flex-start;
+}
+.ui-shell-header-menu-item2 {
+  	position: absolute;
+  	top: 893px;
+  	left: 287px;
+  	background-color: rgba(255, 255, 255, 0);
+  	border-bottom: 1px solid #c6c6c6;
+  	box-sizing: border-box;
+  	width: 74px;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: flex-start;
+}
+.pcos-mobile {
+  	width: 100%;
+  	position: relative;
+  	background: linear-gradient(180deg, rgba(255, 70, 34, 0.53) 34.64%, rgba(161, 192, 218, 0.69) 81.02%, rgba(254, 241, 246, 0.22)), #fff;
+  	height: 1009px;
+  	overflow: hidden;
+  	text-align: left;
+  	font-size: 14px;
+  	color: #525252;
+  	font-family: 'IBM Plex Sans';
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  	// const ageRange = localStorage.getItem("userAgeRange");
+	// const pcosAnswer = localStorage.getItem("userDI_PCOS");
+	// const menstrualCycle = localStorage.getItem("userCycle");
+	// const moodChanges = localStorage.getItem("userImpactMood");
+	// const pelvicPinorDscomfort = localStorage.getItem("userImpactPain");
+	// const skinAndHair = JSON.parse(localStorage.getItem("skinAndHairSelections") || "[]");
+	// const cravingMeal = localStorage.getItem("userCravings");
+	// const lossWeight = localStorage.getItem("userWeight");
+	// const gainWeight = localStorage.getItem("userGain");
+	// const Prediabetes = localStorage.getItem("userPrediabetes");
+	// const PcosChallenge = localStorage.getItem("userPcosChallenge");
+
+	// console.log("Age Range:", ageRange);
+	// console.log("Diagnosed with PCOS:", pcosAnswer);
+	// console.log("Menstrual cycles:", menstrualCycle);
+	// console.log("Mood changes:", moodChanges);
+	// console.log("Pelvic pain or discomfort?:", pelvicPinorDscomfort);
+	// console.log("Skin and Hair problems:", skinAndHair);
+	// console.log("Frequent sugar cravings or energy crashes after meals:", cravingMeal);
+	// console.log("Difficulty losing weight even with diet & exercise:", lossWeight);
+	// console.log("Experience unexplained weight gain, especially around your belly:", gainWeight);
+	// console.log("Tested for insulin resistance or prediabetes:", Prediabetes);
+	// console.log("Biggest issue that you face dealing with PCOS:", PcosChallenge);
+
+  // Email validation function
+  function isValidEmail(email) {
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    return emailPattern.test(email);
+  }
+
+  // Centralized click handler for Next button
+  function handleMain1Click(e) {
+    e.preventDefault(); // Always prevent default to control navigation
+    const checkbox = document.getElementById('join');
+	
+	if (!checkbox.checked) {
+	alert('Please check the box to join the PCOS community before proceeding.');
+	return;
+	}
+	
+	console.log("Checkbox is checked.");
+
+	const emailInput = document.getElementById('email');
+    const email = emailInput ? emailInput.value.trim() : '';
+
+    // if (!isValidEmail(email)) {
+    //   alert('Please enter a valid email address.');
+    //   return;
+    // }
+
+    console.log("Valid email:", email);
+
+    // localStorage.setItem("userEmail", email);
+
+    // Navigate to complete.html
+    window.location.href = "complete.html";
+  
+	}
+	// Handler for "Back" button
+	function handleBackClick(e) {
+		e.preventDefault();
+		window.location.href = "question11.html";
+	}
+
+	// Attach event listeners
+	const nextButton = document.querySelector(".buttons-main1");
+	const backButton = document.querySelector(".buttons-main");
+
+	if (nextButton) {
+		nextButton.addEventListener("click", handleMain1Click);
+	}
+
+	if (backButton) {
+		backButton.addEventListener("click", handleBackClick);
+	}
+});
+</script>
+</html>

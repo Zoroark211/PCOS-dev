@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+  	<meta charset="utf-8">
+  	<meta name="viewport" content="initial-scale=1, width=device-width">
+  	
+  	<link rel="stylesheet" href="css/firstQuestion.css" />
+  	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" />
+  	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" />
+  	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM Plex Sans:wght@400&display=swap" />
+  	
+  	
+  	
+</head>
+<body>
+  	
+  	<div class="pcos-mobile">
+    		<div class="modal-header-h4-style-parent">
+      			<div class="modal-header-">Tell us about you!</div>
+      			<div class="frame-wrapper">
+        				<div class="group-parent">
+          					<div class="frame-container">
+            						<div class="frame-parent">
+              							<div class="modal-body-text-wrapper">
+                								<div class="modal-body-text">What’s your age range?</div>
+              							</div>
+              							<div class="frame-div">
+                								<div class="radio-button-label-parent">
+                  									<label class="radio-button-label">
+														<input type="radio" name="age" value="Under 18" />
+														<span class="radio-button1"></span>
+														<span class="label">Under 18</span>
+													</label>
+                  									<label class="radio-button-label">
+														<input type="radio" name="age" value="18 - 24" />
+														<span class="radio-button1"></span>
+														<span class="label">18 - 24</span>
+													</label>
+
+													<label class="radio-button-label">
+														<input type="radio" name="age" value="25 - 34" />
+														<span class="radio-button1"></span>
+														<span class="label">25 - 34</span>
+													</label>
+
+													<label class="radio-button-label">
+														<input type="radio" name="age" value="35 - 44" />
+														<span class="radio-button1"></span>
+														<span class="label">35 - 44</span>
+													</label>
+
+													<label class="radio-button-label">
+														<input type="radio" name="age" value="45+" />
+														<span class="radio-button1"></span>
+														<span class="label">45+</span>
+													</label>
+                  								</div>
+                							</div>
+              							</div>
+            						</div>
+          					</div>
+          					<div class="frame-wrapper1">
+            						<div class="frame-group">
+              							<div class="buttons-main-parent">
+                								<button class="buttons-main">
+                  									<div class="button-label">Back</div>
+												</button>
+                								<button class="buttons-main1">
+                  									<div class="button-label">Next</div>
+												</button>
+              							</div>
+              							<div class="group-wrapper">
+                								<div class="group-container">
+                  									<div class="group-frame">
+                    										<div class="modal-header-h4-style-wrapper">
+                      											<div class="modal-header-container">
+                        												<p class="footer-info-and">© Footer info and other stuff can go here</p>
+                        												<p class="footer-info-and">&nbsp;</p>
+                        												<p class="footer-info-and">Other info that’s needed in the footer as well</p>
+                      											</div>
+                    										</div>
+                  									</div>
+                  									<div class="navigation">
+                    										<div class="nav-items">
+                    										</div>
+                  									</div>
+                								</div>
+              							</div>
+            						</div>
+          					</div>
+        				</div>
+      			</div>
+    		</div>
+    		<div class="ui-shell-header-menu-item">
+      			<div class="menu-item">
+        				<div class="link">Terms of Use</div>
+      			</div>
+    		</div>
+    		<div class="ui-shell-header-menu-item1">
+      			<div class="menu-item">
+        				<div class="link">Privacy</div>
+      			</div>
+    		</div>
+    		<div class="ui-shell-header-menu-item2">
+      			<div class="menu-item">
+        				<div class="link">Contact</div>
+      			</div>
+    		</div>
+  	</div>
+  	
+  	
+  	
+  	
+</body>
+<script>
+  // Function to handle Next button click
+  function handleNextClick(event) {
+    const selectedQ1 = document.querySelector('input[name="age"]:checked');
+
+    if (!selectedQ1) {
+      // Show alert if no option is selected
+      alert("Please select your age range before continuing.");
+      event.preventDefault(); // Prevent default navigation
+      return false;
+    }
+
+	localStorage.setItem("userAgeRange", selectedQ1.value);
+
+    // Proceed to next page
+    window.location.href = 'question2.html';
+  }
+
+  // Function to handle Back button click
+  function handleBackClick() {
+    window.location.href = 'index.html';
+  }
+
+  // Set up event listeners after DOM is fully loaded
+  document.addEventListener("DOMContentLoaded", function () {
+	const savedAge = localStorage.getItem("userAgeRange");
+  		if (savedAge) {
+    const ageOption = document.querySelector(`input[name="age"][value="${savedAge}"]`);
+    	if (ageOption) {
+      	ageOption.checked = true;
+   		 }
+ 	 }
+
+    const nextButton = document.querySelector(".buttons-main1");
+    const backButton = document.querySelector(".buttons-main");
+
+    if (nextButton) {
+      nextButton.addEventListener("click", handleNextClick);
+    }
+
+    if (backButton) {
+      backButton.addEventListener("click", handleBackClick);
+    }
+  });
+</script>
+</html>
